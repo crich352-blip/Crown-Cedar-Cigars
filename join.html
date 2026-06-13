@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join the Crown | Crown & Cedar Cigars</title>
+<meta name="description" content="Join the Crown & Cedar Cigars community for new release announcements, exclusive offers, and event invitations.">
+<link rel="icon" href="images/C_C_Logo.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="age-gate">
+  <div class="box">
+    <img src="images/C_C_Logo.jpeg" alt="Crown & Cedar Cigars crest">
+    <h2>Welcome to Crown &amp; Cedar</h2>
+    <p>This site is intended for adults of legal smoking age in their jurisdiction. Please confirm your age to enter.</p>
+    <div class="actions">
+      <button class="btn btn-solid" id="age-enter">I am of legal age</button>
+      <button class="decline" id="age-leave">Exit</button>
+    </div>
+  </div>
+</div>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="index.html" class="brand">
+      <img src="images/C_C_Logo.jpeg" alt="">
+      <span>Crown &amp; Cedar<span class="sub">Cigars</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">Our Story</a></li>
+      <li><a href="collection.html">Collection</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="join.html" class="active">Join the Crown</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <div class="page-head">
+    <span class="eyebrow">Become Part Of The Community</span>
+    <h1>Join the Crown</h1>
+    <p>New release announcements, exclusive offers, event invitations, pairing recommendations, and cigar education content.</p>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="split">
+        <div class="reveal">
+          <span class="eyebrow">What You'll Get</span>
+          <h2>Welcome to the Crown</h2>
+          <div class="pillars" style="grid-template-columns:1fr;gap:1rem;margin-top:1.6rem;">
+            <div class="pillar" style="text-align:left;padding:0;">
+              <h3>&#9670;&nbsp; New Release Announcements</h3>
+              <p>Be the first to know when a new blend joins the collection.</p>
+            </div>
+            <div class="pillar" style="text-align:left;padding:0;">
+              <h3>&#9670;&nbsp; Exclusive Offers</h3>
+              <p>Member-only pricing and early access to limited releases.</p>
+            </div>
+            <div class="pillar" style="text-align:left;padding:0;">
+              <h3>&#9670;&nbsp; Event Invitations</h3>
+              <p>Tastings, lounge nights, and golf-course gatherings.</p>
+            </div>
+            <div class="pillar" style="text-align:left;padding:0;">
+              <h3>&#9670;&nbsp; Pairing Recommendations</h3>
+              <p>Curated pairings for bourbon, coffee, and everything in between.</p>
+            </div>
+            <div class="pillar" style="text-align:left;padding:0;">
+              <h3>&#9670;&nbsp; Cigar Education</h3>
+              <p>Guides for both first-timers and seasoned aficionados.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal" style="transition-delay:0.1s;">
+          <form class="form-card" id="join-form" novalidate>
+            <span class="eyebrow">Join the Crown &amp; Cedar Community</span>
+            <h3 style="margin-bottom:1.4rem;font-size:1.6rem;">Sign Up</h3>
+
+            <div class="field">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required autocomplete="name">
+            </div>
+
+            <div class="field">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required autocomplete="email">
+            </div>
+
+            <div class="field">
+              <label for="dob">Date of Birth</label>
+              <input type="date" id="dob" name="dob" required>
+            </div>
+
+            <div class="field">
+              <label for="interest">Primary Interest</label>
+              <select id="interest" name="interest">
+                <option value="release">New Release Announcements</option>
+                <option value="offers">Exclusive Offers</option>
+                <option value="events">Event Invitations</option>
+                <option value="pairings">Pairing Recommendations</option>
+                <option value="education">Cigar Education</option>
+              </select>
+            </div>
+
+            <div class="field checks">
+              <label><input type="checkbox" required> I confirm I am of legal smoking age in my jurisdiction.</label>
+              <label><input type="checkbox"> I'd like to receive occasional emails from Crown &amp; Cedar Cigars.</label>
+            </div>
+
+            <button type="submit" class="btn btn-solid" style="width:100%;justify-content:center;">Join the Crown</button>
+            <p class="form-note" id="join-note" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="smoke-divider" aria-hidden="true">
+    <svg viewBox="0 0 900 90" preserveAspectRatio="none">
+      <path class="wisp" d="M0,60 C150,20 300,80 450,40 C600,0 750,70 900,30"/>
+      <path class="wisp b" d="M0,40 C150,80 300,10 450,60 C600,90 750,20 900,60"/>
+    </svg>
+  </div>
+
+  <section class="band">
+    <div class="wrap reveal">
+      <p>Great cigars create great conversations. We believe relationships are built one story, one handshake, and one cigar at a time.</p>
+      <p class="small">Crown &amp; Cedar Cigars &mdash; Est. 2026</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="index.html" class="brand">
+      <img src="images/C_C_Logo.jpeg" alt="">
+      <span>Crown &amp; Cedar<span class="sub">Cigars</span></span>
+    </a>
+    <p>Premium Cigars. Elevated Always. Built for those who lead from the front, celebrate the grind, and understand that success tastes better when shared.</p>
+    <div class="footer-links">
+      <a href="about.html">Our Story</a>
+      <a href="collection.html">Collection</a>
+      <a href="faq.html">FAQ</a>
+      <a href="join.html">Join the Crown</a>
+    </div>
+    <p class="legal">&copy; 2026 Crown &amp; Cedar Cigars. All rights reserved.</p>
+    <p class="age-gate-note">WARNING: Cigar smoking is harmful to your health and may be habit forming. Must be of legal smoking age to purchase.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
